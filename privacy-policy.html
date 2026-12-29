@@ -25,16 +25,18 @@
     <p class="brand">FISHCORE</p>
     <h1>Privacy Policy</h1>
     <p><strong>Florida Dock Fishing VR</strong></p>
-    <p class="updated">Last updated: December 21, 2026</p>
+    <p class="updated">Last updated: December 29, 2026</p>
 
     <p>This Privacy Policy explains how FishCore handles information when you use Florida Dock Fishing VR, a virtual reality fishing game for Meta Quest devices.</p>
 
     <h2>1. Information We Collect</h2>
     <p>Florida Dock Fishing VR does not require you to create an account with FishCore. The game is designed so that the developer does not directly collect or maintain personal profile information through the game.</p>
     <p>Game progress and gameplay settings are stored locally on your device, unless a platform feature provided by Meta handles that information under Meta's own services and policies.</p>
+    <p>If you choose to use online multiplayer, some technical and gameplay data is sent over the internet. This is described in <a href="#online-multiplayer">section 6</a>.</p>
 
     <h2>2. VR Device Data</h2>
     <p>The game uses information from the headset, controllers, and supported tracking features as needed to provide the VR experience. This information is processed by the device and the game to support gameplay and interaction. FishCore does not use this information to identify you.</p>
+    <p>When you are in an online multiplayer room, the position and rotation of your head and hands in the game are also sent to the other players in that room so they can see your avatar move. See <a href="#online-multiplayer">section 6</a>.</p>
     <p>Meta may independently collect device, account, usage, diagnostic, or other information when you use a Meta Quest device or platform services. That processing is governed by Meta's privacy policy and settings, not this policy.</p>
 
     <h2>3. Analytics and Advertising</h2>
@@ -46,14 +48,59 @@
 
     <h2>5. Data Storage and Deletion</h2>
     <p>Game progress is stored locally on the headset. Uninstalling the game may delete locally stored game data. Data handled by Meta platform features, including any platform-managed cloud services, is subject to Meta's retention and deletion practices.</p>
+    <p>Uninstalling the game does not delete data already processed by Unity for online multiplayer. Retention and deletion of that data are described in <a href="#online-multiplayer">section 6</a>.</p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2 id="online-multiplayer">6. Online Multiplayer and Network Data</h2>
+    <p>Versions of Florida Dock Fishing VR that include online multiplayer let up to four players fish together. Multiplayer is optional. The game does not sign in to the multiplayer service until you create or join a room.</p>
+
+    <p><strong>Private rooms and room codes.</strong> One player creates a private room and receives a room code. Other players join by entering that code. Rooms are not shown in a public list. Anyone who has the code can try to join while the room is open and has space, so share it only with people you want to play with.</p>
+
+    <p><strong>What other players in your room receive.</strong> To show everyone the same scene, the game sends:</p>
+    <ul>
+      <li>your chosen avatar and the map you are on;</li>
+      <li>the position and rotation of your head and hands, and how closed your hands are;</li>
+      <li>your fishing rod, reel movement, fishing line, float, lure, hook and bait;</li>
+      <li>the fish on your line or in your hands, including its species, size and movement;</li>
+      <li>gameplay events such as joining, leaving and changing maps, with the timing and connection numbers needed to keep players in sync.</li>
+    </ul>
+    <p>The game does not send your name, email address or Meta account name to other players, and it does not include voice or text chat. FishCore does not record or store the movement and gameplay data exchanged in a room.</p>
+
+    <p><strong>Who provides the service.</strong> Online multiplayer uses services from Unity Technologies ("Unity"), which processes the data below to provide them:</p>
+    <ul>
+      <li><strong>Unity Authentication</strong> signs you in anonymously. It creates a random Unity player ID, without asking for a name, email address or password. A sign-in token is saved on your headset so the same ID can be used again, and an installation identifier may be sent to Unity when you sign in again.</li>
+      <li><strong>Unity Lobby</strong> manages the room: its code, its members and their player IDs.</li>
+      <li><strong>Unity Relay</strong> passes network traffic between players through Unity's servers, so players do not connect directly to each other.</li>
+    </ul>
+
+    <p><strong>Network and technical data.</strong> According to Unity's documentation, Lobby and Relay always process your IP address and Unity player ID, because the services cannot work without them. Unity also states that these services collect approximate location, that Lobby collects diagnostic information, and that Relay collects activity information about use of the service. An IP address can indicate a general location, such as a city or country. The game does not request your precise location.</p>
+    <p>FishCore does not operate its own multiplayer server or player database. As the developer, FishCore can access Unity player IDs and service information through Unity's developer tools.</p>
+
+    <p><strong>Why this data is processed.</strong> It is used to sign you in anonymously, create and join rooms, choose a suitable server region, connect players, synchronize gameplay, and keep the service working. Unity also lists analytics as a purpose for some Relay data. FishCore does not use multiplayer data for advertising and does not sell it.</p>
+
+    <p><strong>How long it is kept.</strong> Unity's documentation states that:</p>
+    <ul>
+      <li>Relay keeps personal data for 30 days;</li>
+      <li>Lobby does not store IP addresses or player IDs as records, but player IDs can remain in service logs for up to 30 days;</li>
+      <li>Authentication keeps the player ID until it is deleted.</li>
+    </ul>
+
+    <p><strong>Deletion and access requests.</strong> You can contact FishCore using the address in section 9 to ask for access to, or deletion of, your multiplayer data. Because the Unity player ID is random and is not linked to your name, we may need more information to find the right record, and in some cases we may be unable to identify it.</p>
+
+    <p><strong>More information from Unity:</strong></p>
+    <ul>
+      <li><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a></li>
+      <li><a href="https://docs.unity.com/en-us/mps-sdk/privacy/privacy-overview-mps-sdk">Privacy overview for Unity Lobby and Relay</a></li>
+      <li><a href="https://docs.unity.com/en-us/authentication/privacy-and-consent/overview">Privacy overview for Unity Authentication</a></li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
     <p>Florida Dock Fishing VR is intended to be used in accordance with the age requirements and parental controls applicable to the Meta Quest platform. FishCore does not knowingly collect personal information directly from children through the game.</p>
 
-    <h2>7. Changes to This Policy</h2>
+    <h2>8. Changes to This Policy</h2>
     <p>FishCore may update this Privacy Policy when the game or its data practices change. The latest version will be published on this page, with the updated date shown at the top.</p>
 
-    <h2>8. Contact</h2>
+    <h2>9. Contact</h2>
     <p>If you have questions about this Privacy Policy, contact FishCore at: <strong>[fishcore.support@gmail.com]</strong></p>
 
     <footer>© 2026 FishCore. Florida Dock Fishing VR.</footer>
